@@ -1,0 +1,14 @@
+# Agentify starter: Movie and book picker for a Discord server (https://agentify.fyi/templates/discord-movie-book-picker)
+# runsOn: hostinger
+# channels: discord
+# The system prompt is filled in by Agentify when you create the project from the template.
+version: "1"
+name: "Movie and book picker for a Discord server"
+framework: openclaw
+config:
+  agentSlug: discord-movie-book-picker
+model:
+  provider: openai
+  modelId: gpt-4o-mini
+prompts:
+  system: ""
